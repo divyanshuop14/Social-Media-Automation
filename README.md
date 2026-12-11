@@ -35,6 +35,22 @@ flowchart TD
  G --> H
 ```
 
+## Workflow Visualizations
+
+### Main Automation Workflow
+
+Architecture diagram illustrating video retrieval, AI-powered metadata generation, and platform-specific publishing integrations.
+
+![Main Automation Workflow](Complete%20Workflow%20Automation%20Blueprint.png)
+
+### Execution Status Monitoring
+
+Architecture diagram illustrating scheduled execution monitoring, status processing, and Google Sheets reporting.
+
+![Execution Status Workflow](Execution%20Status%20Workflow%20Infographic.png)
+
+*These diagrams illustrate the system design; they are not screenshots of live executions.*
+
 ## Technology Stack
 
 | Technology | Purpose |
