@@ -2,94 +2,86 @@
 
 ## Project Overview
 
-An end-to-end, AI-powered social media automation system built using n8n. This project automates video processing, content generation, and publishing across multiple social media platforms.
-
-By simply uploading a video to Google Drive, the workflow automatically processes the video, generates platform-specific content using Google Gemini AI, and publishes it to YouTube, Facebook, and Instagram.
+An end-to-end automation system that streamlines video content optimization and publishing across YouTube, Facebook, and Instagram. A single upload to Google Drive initiates an automated pipeline that combines AI-powered video analysis, structured data processing, and platform-specific API integrations.
 
 ## Key Features
 
-- Automated video detection from Google Drive.
+- Automatic video detection and retrieval from Google Drive.
 - AI-powered video analysis using Google Gemini.
-- Automatic generation of SEO-friendly titles, descriptions, tags, and hashtags.
-- Platform-specific content generation.
-- Automated YouTube video publishing.
-- Automated Facebook video publishing.
-- Automated Instagram content publishing.
-- Workflow execution and status monitoring.
-- Self-hosted automation using Docker.
-- Reduced manual effort in content publishing.
+- SEO-friendly titles, descriptions, tags, and hashtags.
+- Platform-specific metadata generation and automated publishing.
+- Execution status monitoring and self-hosted deployment.
 
-## Tech Stack
+## Supported Platforms
+
+| Platform | Capabilities |
+|---|---|
+| YouTube | Video publishing, titles, descriptions and tags |
+| Facebook | Video publishing, titles and hashtags |
+| Instagram | Video publishing, captions and hashtags |
+
+## System Architecture
+
+```mermaid
+flowchart TD
+ A[Google Drive Upload] --> B[Video Detection and Processing]
+ B --> C[AI Content Analysis]
+ C --> D[Platform-Specific Metadata]
+ D --> E[YouTube]
+ D --> F[Facebook]
+ D --> G[Instagram]
+ E --> H[Status Monitoring]
+ F --> H
+ G --> H
+```
+
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| n8n | Workflow Automation |
-| Docker | Self-Hosted Deployment |
-| Google Gemini AI | AI Video Analysis and Content Generation |
-| Google Drive API | Video Storage and Retrieval |
-| YouTube Data API | YouTube Publishing |
-| Facebook Graph API | Facebook Publishing |
-| Instagram Graph API | Instagram Publishing |
-| Google Sheets | Data Management |
-| JavaScript | Data Processing and Transformation |
-| REST APIs | Platform Integration |
+| Google Gemini AI | Video analysis and content generation |
+| JavaScript and JSON | Data transformation |
+| REST APIs | Platform integration |
+| Google Drive API | Cloud storage |
+| YouTube Data API | Video publishing |
+| Meta Graph API | Facebook and Instagram publishing |
+| Google Sheets | Data management |
+| Docker | Containerized deployment |
+| n8n | Workflow orchestration |
 
-## Workflow Architecture
+## Business Benefits
 
-1. Upload a video to Google Drive.
-2. Google Drive Trigger detects the new file.
-3. n8n downloads and processes the video.
-4. Google Gemini AI analyzes the video.
-5. AI generates platform-specific metadata.
-6. Generated content is processed and formatted.
-7. Videos are automatically published to YouTube, Facebook, and Instagram.
-8. Execution status is monitored.
+- Reduces repetitive manual publishing tasks.
+- Simplifies multi-platform content distribution.
+- Supports consistent content optimization.
+- Provides a foundation for scalable marketing automation.
 
-## Installation and Setup
+## Installation and Configuration
 
-1. Install Docker and set up n8n.
-2. Download the workflow JSON file from this repository.
-3. Import the JSON file into n8n.
-4. Configure the required API credentials.
-5. Configure Google Drive and the required social media accounts.
-6. Test the workflow.
-7. Activate the workflow for automated execution.
+1. Set up Docker and the n8n runtime.
+2. Download and import the workflow JSON.
+3. Configure your own API credentials, account identifiers, and Google Drive folder.
+4. Test each integration before activating the workflow.
+5. Configure status monitoring separately if required.
 
-## Security and Configuration
+## Security
 
-Sensitive API keys, access tokens, and personal configuration values must be excluded from the public repository.
+Never publish API keys, access tokens, or private configuration values. Configure credentials securely before running the workflow.
 
-Users must configure their own credentials before executing the workflow.
-
-## Project Objectives
-
-- Automate repetitive content publishing tasks.
-- Reduce manual intervention.
-- Improve content publishing efficiency.
-- Demonstrate practical AI and API integration.
-- Build a scalable, multi-platform automation solution.
-
-## Future Enhancements
+## Future Roadmap
 
 - Cloud-based deployment.
-- Automated thumbnail generation.
-- Advanced error handling and retry mechanisms.
-- Social media analytics dashboard.
-- Intelligent content scheduling.
-- Support for additional social media platforms.
+- AI-powered thumbnail generation.
+- Content scheduling.
+- Analytics dashboard.
+- Enhanced error handling and retries.
 
 ## Skills Demonstrated
 
-- Workflow Automation
-- Artificial Intelligence Integration
-- REST API Integration
-- JSON Data Processing
-- JavaScript
-- Docker and Self-Hosting
-- Multi-Platform Integration
-- Automation System Design
-- Debugging and Troubleshooting
+AI integration, automation engineering, REST API integration, JavaScript, structured data processing, containerized deployment, and technical troubleshooting.
 
-## Divyanshu
+## Author
 
-Developed as an independent portfolio project to demonstrate practical skills in AI-powered automation, API integration, and workflow development.
+**Divyanshu**
+
+Independent portfolio project demonstrating AI-powered automation and API-driven system development.
