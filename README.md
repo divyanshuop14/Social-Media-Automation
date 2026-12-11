@@ -1,4 +1,4 @@
-# AI-Powered Social Media Automation using n8n
+# AI-Powered Social Media Automation System
 
 ## Project Overview
 
